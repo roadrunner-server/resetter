@@ -1,5 +1,5 @@
-github.com/roadrunner-server/endure/v2 v2.7.2 h1:3mcYntLfTQqR+HIr5aVZz5giM7lVr+5obYFOxZMddK0=
-github.com/roadrunner-server/endure/v2 v2.7.2/go.mod h1:SUaZ6oGvNMicVjMsMlYicPUJ9cQJ/QW0KBPObs1pOKs=
+github.com/roadrunner-server/endure/v2 v2.7.3 h1:yBvPPPSWLfmntPbUs6yJPKdnJgpp/Ci3gM++w4WyxUQ=
+github.com/roadrunner-server/endure/v2 v2.7.3/go.mod h1:PqMV5rgTK2qDrJk4i7f9AyDJPy5GLqJAGmQM50rcUUA=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 go.yaml.in/yaml/v3 v3.0.6 h1:zcDfvjXEqTQmpjniUBLc91xYJMB2c4QOFxEF/LCEckM=
